@@ -1,0 +1,3 @@
+Welcome to the course-project-exam-centre wiki!
+
+Our project aims to aid students in writing tests through providing a timed environment for the student when writing practice tests. When tests have been completed, students will be able to share and review solutions for specific tests. These tests will also be created by the students and uploaded for others to try. Each test will have its own discussion board allowing the students to discuss solutions.
